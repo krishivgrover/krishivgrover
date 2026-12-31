@@ -48,7 +48,7 @@ Oracle Cloud Infrastructure 2025 Developer Professional · OCI 2025 Foundations 
 
 ## 🕹️ Contribution map | Player 1
 
-![Purple contribution calendar](https://github-contribution-merger.apoorvdarshan.com/api/merge?users=krishivgrover&theme=purple-dark)
+![Contribution snake](assets/contribution-snake.svg)
 
 [![Animated PokeParty](assets/party.svg)](PC_BOX.md)
 
