@@ -1,0 +1,25 @@
+name: Update contribution snake
+on:
+  schedule:
+    - cron: "15 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+              assets/contribution-snake.svg?color_snake=#f472b6&color_dots=#161b22,#3b245a,#6d3ba2,#a669db,#e1b7ff
+      - name: Commit snake
+        run: |
+            git add assets/contribution-snake.svg
+            if git diff --cached --quiet; then exit 0; fi
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore: update contribution snake"
+            git push
