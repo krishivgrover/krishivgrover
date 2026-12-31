@@ -7,6 +7,14 @@ Final-year B.Tech ECE at DCRUST · Java & Spring Boot · AI & embedded projects
 
 ![Pikachu](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png) ![Bulbasaur](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png) ![Charmander](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png) ![Squirtle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png)
 
+## 👾 Level select | Projects
+
+| Project | Snapshot |
+| :--- | :--- |
+| [**Kubota AI Service Assistant**](https://github.com/krishivgrover/kubota-ai-guide) | Gemini-assisted troubleshooting with complaint classification and a manual-review fallback. |
+| [**MINSS-EMS Vehicle Safety System**](https://github.com/krishivgrover/MINSS-EMS-Multilayer-Intelligent-Vehicle-Safety-and-Emergency-Management-System) | Team-built Arduino prototype combining sensor inputs, relay-based motor control and GPS/GSM alerts. |
+| **Supermarket Billing & Inventory System** | Java, JDBC and MySQL project for inventory management and PDF receipts. |
+
 ```
 .--------------------------.
 |  > READY PLAYER ONE      |
@@ -33,14 +41,6 @@ I'm a final-year ECE student interested in software engineering and embedded sys
 During my IT internship at Escorts Kubota, I contributed to computer-vision tools, tested AI features and built a troubleshooting chatbot.
 
 🎯 Exploring backend development, practical AI and embedded systems. Open to software and hardware opportunities.
-
-## 👾 Level select | Projects
-
-| Project | Snapshot |
-| :--- | :--- |
-| [**Kubota AI Service Assistant**](https://github.com/krishivgrover/kubota-ai-guide) | Gemini-assisted troubleshooting with complaint classification and a manual-review fallback. |
-| [**MINSS-EMS Vehicle Safety System**](https://github.com/krishivgrover/MINSS-EMS-Multilayer-Intelligent-Vehicle-Safety-and-Emergency-Management-System) | Team-built Arduino prototype combining sensor inputs, relay-based motor control and GPS/GSM alerts. |
-| **Supermarket Billing & Inventory System** | Java, JDBC and MySQL project for inventory management and PDF receipts. |
 
 ## ☁️ Credentials
 
