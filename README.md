@@ -1,7 +1,23 @@
-![Krishiv Grover — Software, AI and Embedded Systems](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=220&section=header&text=Krishiv%20Grover&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20%7C%20AI%20%7C%20Embedded%20Systems&descAlignY=64&descSize=18)
+![Player 1: Krishiv Grover](https://capsule-render.vercel.app/api?type=rect&color=0:1e1b4b,100:7c3aed&height=220&section=header&text=PLAYER%201%3A%20Krishiv%20Grover&fontSize=45&fontColor=ffffff&fontAlignY=35&desc=SOFTWARE%20%7C%20AI%20%7C%20EMBEDDED%20SYSTEMS&descAlignY=65&descSize=18)
+
+![Arcade tagline](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=3000&pause=1000&color=8B5CF6&width=700&lines=INSERT+COIN+TO+EXPLORE;BUILD+%7C+LEARN+%7C+REPEAT;JAVA+%2B+AI+%2B+EMBEDDED)
 
 **Building practical software and connected systems.**
 Final-year B.Tech ECE at DCRUST · Java & Spring Boot · AI & embedded projects
+
+![Pikachu](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png) ![Bulbasaur](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png) ![Charmander](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png) ![Squirtle](https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png)
+
+```
+.--------------------------.
+|  > READY PLAYER ONE      |
+|    BUILD // LEARN        |
+'--------------------------'
+    |__________________|
+  /  +          o  o   \
+  \____________________/
+  ```
+  
+## 🎮 Loadout | Toolkit
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
@@ -10,7 +26,7 @@ Final-year B.Tech ECE at DCRUST · Java & Spring Boot · AI & embedded projects
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## ⚡ About me
+## 🕹️ Player profile | About me
 
 I'm a final-year ECE student interested in software engineering and embedded systems. My work spans Java development, AI-assisted tools and connected hardware.
 
@@ -18,7 +34,7 @@ During my IT internship at Escorts Kubota, I contributed to computer-vision tool
 
 🎯 Exploring backend development, practical AI and embedded systems. Open to software and hardware opportunities.
 
-## 🚀 Selected work
+## 👾 Level select | Projects
 
 | Project | Snapshot |
 | :--- | :--- |
