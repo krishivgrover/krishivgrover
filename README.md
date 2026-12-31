@@ -46,6 +46,12 @@ During my IT internship at Escorts Kubota, I contributed to computer-vision tool
 
 Oracle Cloud Infrastructure 2025 Developer Professional · OCI 2025 Foundations Associate
 
+## 🕹️ Contribution map | Player 1
+
+![Purple contribution calendar](https://github-contribution-merger.apoorvdarshan.com/api/merge?users=krishivgrover&theme=purple-dark)
+
+[![Animated PokeParty](assets/party.svg)](PC_BOX.md)
+
 ---
 
 *Thanks for stopping by — explore the repositories below.*
