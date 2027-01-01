@@ -1,8 +1,8 @@
 # @krishivgrover's PokéParty PC Box
 
-> **5 / 129** Gen 1–2 families collected · **107** contributions (12m) · **5 / 6** Active Party
+> **5 / 129** Gen 1–2 families collected · **115** contributions (12m) · **5 / 6** Active Party
 
-**Next milestone:** New catch at 125 (`18` commits to go)
+**Next milestone:** New catch at 125 (`10` commits to go)
 
 ## Active Party (Best 6)
 
